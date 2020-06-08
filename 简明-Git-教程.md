@@ -76,7 +76,7 @@ git push origin HEAD
 
 ![1](./images/3.png)
 
-接着，前往 Github 上你的远程仓库。你应该会看到一个黄色的框框，点击其中的 Compare & pull request 按钮。填写说明，点击 Create pull request 按钮，这样就发起合并请求了，（或者通过 New pull request 按钮，由你的远程仓库 Master 分支向源仓库 Master 分支发起一次PR）。
+接着，前往 Github 上你的远程仓库。你应该会看到一个黄色的框框，点击其中的 Compare & pull request 按钮。填写说明，点击 Create pull request 按钮，这样就发起合并请求了，（或者通过 New pull request 按钮，由你的远程仓库相应分支向源仓库 Master 分支发起一次PR）。
 
 ![1](./images/4.png)
 
