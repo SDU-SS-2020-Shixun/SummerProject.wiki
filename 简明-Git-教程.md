@@ -27,7 +27,7 @@
    ```bash
    # 将你的远程仓库克隆到本地
    git clone https://github.com/你的用户名/SummerProject.git --depth=1 
-   cd WJZgit
+   cd SummerProject
    # 添加源仓库为上游
    git remote add upstream https://github.com/SDU-SS-2020-Shixun/SummerProject.git
    ```
